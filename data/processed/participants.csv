@@ -5,6 +5,7 @@ session_id,session_code,participant_code,treatment,crt_score,crt_predicted,crt_o
 20261127_Pilot,2gcmttqp,0lo10azf,mandatory,7.0,7.0,0.0,5.0,1,29.0,undergraduate: 4th year,1,1,1,United States,Other,,,94.85,24,18,0
 20261127_Pilot,2gcmttqp,1zval461,mandatory,3.0,7.0,4.0,9.0,0,27.0,undergraduate: 4th year,1,1,1,United Kingdom,Economics,,,118.6,24,21,0
 20261127_Pilot,2gcmttqp,314xhlxb,mandatory,6.0,4.0,-2.0,8.0,0,31.0,undergraduate: 4th year,1,0,1,Canada,Other,,,94.0,24,24,0
+20261127_Pilot,2gcmttqp,38v8bq2m,free,0.0,5.0,5.0,11.0,1,27.0,undergraduate: 4th year,1,1,1,Philippines,Finance,,,112.6,24,24,0
 20261127_Pilot,2gcmttqp,3u6yd9wi,mandatory,7.0,6.0,-1.0,10.0,0,42.0,undergraduate: 4th year,1,0,1,United States,Other,,,94.0,24,24,0
 20261127_Pilot,2gcmttqp,43mrb4un,free,6.0,7.0,1.0,8.0,1,29.0,master,1,0,1,China,Economics,,,103.6,24,24,0
 20261127_Pilot,2gcmttqp,54d5si75,free,6.0,6.0,0.0,5.0,0,61.0,undergraduate: 2nd year,1,1,1,United States,Other,,,50.85,24,23,0
@@ -16,6 +17,7 @@ session_id,session_code,participant_code,treatment,crt_score,crt_predicted,crt_o
 20261127_Pilot,2gcmttqp,8u7hj3bi,mandatory,7.0,5.0,-2.0,8.0,0,34.0,master,1,0,0,United Kingdom,Other Management,,,92.6,24,24,0
 20261127_Pilot,2gcmttqp,9f6ue02o,free,5.0,5.0,0.0,11.0,0,27.0,high-school graduate,0,0,1,Poland,Other Management,,,3.0,24,14,0
 20261127_Pilot,2gcmttqp,9imovyvo,free,7.0,6.0,-1.0,6.0,1,48.0,undergraduate: 4th year,1,1,0,United States,Other,,,102.6,24,24,0
+20261127_Pilot,2gcmttqp,9mhvzcwq,mandatory,6.0,6.0,0.0,10.0,1,12.0,high-school graduate,0,0,0,Canada,Other,,,93.6,24,24,0
 20261127_Pilot,2gcmttqp,awg0kzfr,mandatory,4.0,6.0,2.0,6.0,1,41.0,undergraduate: 4th year,1,0,1,Macedonia [FYROM],Other,,,128.0,24,24,0
 20261127_Pilot,2gcmttqp,ax41nxkx,mandatory,2.0,4.0,2.0,11.0,0,56.0,undergraduate: 3d year,1,0,1,United Kingdom,Economics,,,83.0,24,7,0
 20261127_Pilot,2gcmttqp,b1f3m6yp,optional,7.0,5.0,-2.0,9.0,0,29.0,high-school graduate,0,0,1,Canada,Other,,,117.6,24,19,19
@@ -29,9 +31,11 @@ session_id,session_code,participant_code,treatment,crt_score,crt_predicted,crt_o
 20261127_Pilot,2gcmttqp,h8spgtqr,optional,5.0,5.0,0.0,5.0,0,41.0,undergraduate: 4th year,1,0,0,United States,Other Management,,,102.6,24,0,0
 20261127_Pilot,2gcmttqp,hetw4g1i,mandatory,6.0,7.0,1.0,8.0,1,49.0,undergraduate: 4th year,1,0,0,United Kingdom,Other,,,142.0,24,24,0
 20261127_Pilot,2gcmttqp,i4vr99pq,optional,6.0,7.0,1.0,6.0,0,46.0,undergraduate: 4th year,1,1,1,United Kingdom,Other Management,,,95.85,24,24,24
+20261127_Pilot,2gcmttqp,k0wp431q,mandatory,4.0,6.0,2.0,6.0,1,65.0,master,1,1,1,United States,Finance,,,27.85,24,19,0
 20261127_Pilot,2gcmttqp,khmzxp7s,optional,5.0,7.0,2.0,7.0,0,45.0,undergraduate: 4th year,1,0,1,United States,Other,,,168.6,24,21,21
 20261127_Pilot,2gcmttqp,l8gynih9,optional,7.0,7.0,0.0,6.0,0,68.0,undergraduate: 4th year,1,1,1,United States,Other Management,,,51.6,24,0,0
 20261127_Pilot,2gcmttqp,l9zysjas,free,4.0,5.0,1.0,9.0,0,42.0,high-school graduate,0,1,1,United Kingdom,Finance,,,87.6,24,22,0
+20261127_Pilot,2gcmttqp,ly0h0rwg,optional,7.0,7.0,0.0,1.0,0,22.0,undergraduate: 2nd year,1,1,1,Canada,Economics,,,149.85,24,24,24
 20261127_Pilot,2gcmttqp,m9ldogoh,optional,6.0,5.0,-1.0,5.0,0,37.0,undergraduate: 4th year,1,0,1,United Kingdom,Other,,,204.85,24,1,1
 20261127_Pilot,2gcmttqp,mj0aioy0,optional,6.0,6.0,0.0,8.0,0,42.0,high-school graduate,0,0,1,United Kingdom,Other,,,95.85,24,24,24
 20261127_Pilot,2gcmttqp,neo5zis8,free,7.0,7.0,0.0,11.0,1,47.0,undergraduate: 4th year,1,0,0,Bulgaria,Economics,,,103.0,24,24,0
