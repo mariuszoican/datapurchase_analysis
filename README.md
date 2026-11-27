@@ -1,19 +1,17 @@
-# Data Purchase — analysis
+# Data Purchase — binomial-asset analysis
 
-Lab-session registry and payment file for the Data Purchase experiment.
+Processing for the binomial-asset order-flow experiment (branch `binomialasset-nov26`).
 
 ## Layout
 
 ```
 config/
-  sessions.yaml      # lab-session registry (ids, export dates, oTree codes)
-  parameters.yaml    # show-up fee, E$→CAD rate, completion pages
+  sessions.yaml      # which raw folders and oTree session codes to keep
+  parameters.yaml    # exchange rate, show-up fee, endowment, completion pages
 data/
-  raw/{session_id}/  # immutable oTree dumps — never edit
-  payments/          # payments_{session id}.xlsx (lab folder date)
-  processed/         # processed_panels.csv
-  round_metadata.csv # round-level chart / return metadata
-  archive/           # pilots / excluded sessions
+  raw/{session_id}/  # immutable oTree exports
+  payments/          # payments_{session id}.xlsx
+  processed/         # rounds.csv, participants.csv, order_flow.csv
 src/build/           # process_payments.py, process_panels.py
 ```
 
@@ -26,48 +24,39 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## How to drop new raw data
+## Adding a session
 
-1. Create `data/raw/YYYYMMDD/` (add `_AM` / `_PM` if two sessions share a day).
-2. Copy the oTree CSVs in, keeping export filenames. `post_exp_YYYY-MM-DD.csv` is required for payments.
-3. Register the session in `config/sessions.yaml`:
-
-   ```yaml
-   - id: "20260824"
-     export_date: "2026-08-24"    # must match CSV filename stamp
-     oTree_codes: [9vfoiax5]
-     include: true
-     notes: "Lab session FNCE 449/668"
-   ```
-
-4. Never overwrite an existing raw folder. Never hand-edit files under `data/raw/`.
+1. Create `data/raw/YYYYMMDD/` and copy the oTree CSVs in, keeping their filenames. The build reads `main_`, `post_exp_`, and `main_custom_export_` for that export date.
+2. Register it in `config/sessions.yaml`. List only the real `session.code` values. Demo sessions in the same export are excluded both by that list and by `session.is_demo`.
+3. Do not edit files under `data/raw/`.
 
 ## Payments
 
 ```bash
-make payments ID=20260824
+make payments ID=20261127_Pilot
 ```
 
-Writes `data/payments/payments_{session id}.xlsx` using the lab folder date (`20260824`), plus a sidecar `session_log_{session id}.yaml`. Completers are people on `FinalForProlific` or `Payoff`.
+Writes `data/payments/payments_{id}.xlsx` and `session_log_{id}.yaml`. A completer is someone whose last page is `Payoff` or `FinalForProlific`. Experimental payoff is `participant.payoff` in E$ times `exchange_rate` in `config/parameters.yaml`. The show-up fee is `participation_fee` in the same file (0 until you set it). Rows are kept even when email and student ID were not collected.
 
-| Column | Source |
-|---|---|
-| `email` | `player.email` |
-| `student_id` | `player.student_id` |
-| `participation_fee` | `config/parameters.yaml` |
-| `experimental_payoff` | `participant.payoff` (E$) × `exchange_rate` |
-| `total_payment` | show-up + experimental payoff |
-
-After changing the exchange rate, re-run the same command.
-
-## Analysis panel
+## Analysis files
 
 ```bash
 make panels
 ```
 
-Builds one participant × round file, `data/processed/processed_panels.csv`, from every
-`include: true` session in `config/sessions.yaml`. Training rounds are dropped;
-completers are the same pages as for payments. Round metadata comes from
-`data/round_metadata.csv` and is joined on `series_round` (the shuffled chart id),
-not display `round_number`.
+| File | Contents |
+|---|---|
+| `rounds.csv` | One row per completer per round, including the two practice rounds (`is_practice`). |
+| `participants.csv` | One row per completer: treatment, CRT score and overconfidence, Holt-Laury switch point, demographics, payoff. |
+| `order_flow.csv` | The market series behind the rounds, one row per period, from the oTree custom export. |
+
+`rounds.csv` is the analysis sample. Main-round regressions should restrict to `is_practice == 0`. Useful columns:
+
+- `treatment` is `free`, `mandatory`, or `optional`. `complexity_high` is 1 when the round showed raw order columns.
+- `informed` is the true regime. `data_revealed` is 1 when the participant opened the order flow. `pay_for_data` is 1 only in the optional treatment, after a confirmed purchase.
+- `belief_informative` is the participant's regime call, and `belief_correct` compares it with `informed`. Both are missing when the order flow was not revealed.
+- `prob_high` is the forecast that the asset is worth 100, on a 0–100 scale. `brier` is the squared error of that forecast. `bayes_prob_high` and `bayes_prob_informed` are the posteriors of a Bayesian who sees the whole screen.
+- `investment_share` is the investment as a percent of cash left after the data fee. `selected_for_payment` marks the round that was drawn for payment.
+- `imbalance` is buys minus sells in the current period. `sign_correct` is whether that sign matches the realized state; it is missing on a tie.
+
+Overconfidence in `participants.csv` is the predicted CRT score minus the realized score.

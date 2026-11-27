@@ -1,26 +1,14 @@
-# Lab-session registry for Data Purchase.
+# Session registry for the binomial-asset experiment.
 #
-# Each entry maps a folder under data/raw/{id}/ to the oTree export date
-# stamped in CSV filenames and the session.code values to keep.
-#
-# Rules:
-#   - id:            lab calendar day (YYYYMMDD) + optional _AM/_PM
-#   - export_date:   date string in CSV filenames (YYYY-MM-DD); may differ
-#                    from the folder day when the export ran overnight
-#   - oTree_codes:   session.code values to include from those CSVs
-#   - include:       kept for later analysis sample selection
-#   - notes:         free text for co-authors
+# Each entry maps a folder under data/raw/{id}/ to the date stamped in the
+# oTree CSV filenames and the session.code values to keep. Demo sessions in
+# the same export are left out of oTree_codes.
 #
 # Quote id values so YAML does not parse bare YYYYMMDD as integers.
 
 sessions:
-  - id: "20260824"
-    export_date: "2026-08-24"
-    oTree_codes: [9vfoiax5]
+  - id: "20261127_Pilot"
+    export_date: "2026-11-27"
+    oTree_codes: [2gcmttqp]
     include: true
-    notes: "Lab session FNCE 449/668. 37 completers of 39 who started (2 left in intro)."
-  - id: "20260904"
-    export_date: "2026-09-04"
-    oTree_codes: [sttmxluq]
-    include: true
-    notes: "Lab session. 22 completers of 22 who started."
+    notes: "Binomial-asset pilot. Demo sessions m1vezlti and on9ulrva are in the same export and are excluded."

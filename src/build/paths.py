@@ -13,7 +13,18 @@ RAW_DIR = DATA_DIR / "raw"
 PAYMENTS_DIR = DATA_DIR / "payments"
 PROCESSED_DIR = DATA_DIR / "processed"
 ARCHIVE_DIR = DATA_DIR / "archive"
-ROUND_METADATA = DATA_DIR / "round_metadata.csv"
+
+
+def rounds_path() -> Path:
+    return PROCESSED_DIR / "rounds.csv"
+
+
+def participants_path() -> Path:
+    return PROCESSED_DIR / "participants.csv"
+
+
+def order_flow_path() -> Path:
+    return PROCESSED_DIR / "order_flow.csv"
 
 
 def load_sessions(path: Path | None = None) -> list[dict]:
@@ -53,4 +64,5 @@ def session_log_path(session_id: str) -> Path:
 
 
 def panel_path() -> Path:
-    return PROCESSED_DIR / "processed_panels.csv"
+    """Participant × round file. Kept as an alias of rounds_path."""
+    return rounds_path()

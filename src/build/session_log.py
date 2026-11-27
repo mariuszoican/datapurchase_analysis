@@ -12,9 +12,8 @@ CSV_READ_KW = dict(encoding="utf-8-sig")
 
 
 def nonempty(series: pd.Series) -> pd.Series:
-    return series.notna() & series.astype(str).str.strip().ne("") & series.astype(
-        str
-    ).str.strip().str.lower().ne("nan")
+    text = series.astype("string").str.strip().str.lower()
+    return text.notna() & ~text.isin({"", "nan", "<na>", "none", "nat"})
 
 
 def classify_participants(
@@ -169,11 +168,13 @@ def collect_quality_flags(
         flags.append(f"{len(completed) - n_sid} completers missing student_id")
 
     if not payments.empty:
-        dup_email = payments["email"].astype(str).str.lower().duplicated(keep=False)
-        dup_sid = payments["student_id"].astype(str).duplicated(keep=False)
-        if dup_email.any():
+        if nonempty(payments["email"]).sum() and payments.loc[
+            nonempty(payments["email"]), "email"
+        ].astype("string").str.lower().duplicated(keep=False).any():
             flags.append("duplicate emails in payment file")
-        if dup_sid.any():
+        if nonempty(payments["student_id"]).sum() and payments.loc[
+            nonempty(payments["student_id"]), "student_id"
+        ].astype("string").duplicated(keep=False).any():
             flags.append("duplicate student_ids in payment file")
 
     return flags

@@ -29,6 +29,7 @@ from session_log import (
 )
 
 LAB_COLUMNS = [
+    "participant_code",
     "email",
     "student_id",
     "participation_fee",
@@ -43,10 +44,12 @@ def money(value) -> float:
     )
 
 
+_EMPTY = {"", "nan", "<na>", "none", "nat"}
+
+
 def _has_value(series: pd.Series) -> pd.Series:
-    return series.notna() & series.astype(str).str.strip().ne("") & series.astype(
-        str
-    ).str.strip().str.lower().ne("nan")
+    text = series.astype("string").str.strip().str.lower()
+    return text.notna() & ~text.isin(_EMPTY)
 
 
 def build_payments(
@@ -58,8 +61,11 @@ def build_payments(
     if completed.empty:
         return pd.DataFrame(columns=LAB_COLUMNS)
 
+    # Contact details are optional (collect_contact_info can be off), so a
+    # completer with no email still gets a payment row.
     out = pd.DataFrame(
         {
+            "participant_code": completed["participant.code"].astype(str).str.strip(),
             "email": completed["player.email"].astype(str).str.strip(),
             "student_id": completed["player.student_id"]
             .astype(str)
@@ -70,7 +76,8 @@ def build_payments(
             ),
         }
     )
-    out = out.loc[_has_value(out["email"]) | _has_value(out["student_id"])].copy()
+    for column in ("email", "student_id"):
+        out.loc[~_has_value(out[column]), column] = ""
     out["experimental_payoff"] = out["experimental_payoff_points"].map(
         lambda pts: money(float(pts) * exchange_rate) if pd.notna(pts) else None
     )
@@ -83,7 +90,7 @@ def build_payments(
     )
     return (
         out[LAB_COLUMNS]
-        .sort_values(["email", "student_id"], kind="mergesort")
+        .sort_values(["participant_code"], kind="mergesort")
         .reset_index(drop=True)
     )
 
@@ -94,10 +101,10 @@ def write_payments_xlsx(payments: pd.DataFrame, dest: Path) -> Path:
         payments.to_excel(writer, sheet_name="payments", index=False)
         ws = writer.sheets["payments"]
         for row in range(2, len(payments) + 2):
-            ws[f"B{row}"].number_format = "@"
-            if ws[f"B{row}"].value is not None:
-                ws[f"B{row}"].value = str(ws[f"B{row}"].value)
-            for col in ("C", "D", "E"):
+            ws[f"C{row}"].number_format = "@"
+            if ws[f"C{row}"].value is not None:
+                ws[f"C{row}"].value = str(ws[f"C{row}"].value)
+            for col in ("D", "E", "F"):
                 ws[f"{col}{row}"].number_format = '"$"#,##0.00'
         ws.auto_filter.ref = ws.dimensions
         ws.freeze_panes = "A2"

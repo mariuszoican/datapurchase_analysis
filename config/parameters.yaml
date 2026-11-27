@@ -1,8 +1,9 @@
-# Design / payment parameters shared by session processing.
-# Keep these aligned with the oTree session config and the lab protocol.
+# Payment and design parameters. Keep these aligned with the oTree session
+# config used for the registered sessions.
 
-exchange_rate: 0.10 # experimental $ (E$) → CAD
-participation_fee: 15.00 # CAD show-up fee (not stored in oTree for this lab)
+exchange_rate: 0.20 # E$ to CAD
+participation_fee: 0.00 # CAD show-up fee; set this before building a payment file
+endowment: 100 # E$ per round, before the data fee
 completed_pages: # oTree pages that count as finished
   - FinalForProlific
   - Payoff
