@@ -1,0 +1,37 @@
+\begingroup
+\centering
+\begin{tabular}{lcccccc}
+   \tabularnewline \midrule \midrule
+   Dependent Variable: & \multicolumn{6}{c}{Choose to pay}\\
+   Model:             & (1)          & (2)         & (3)         & (4)          & (5)          & (6)\\  
+                      &  OLS         & OLS         & OLS         & Probit       & Probit       & Probit\\  
+   \midrule
+   \emph{Variables}\\
+   Constant           & 0.64$^{***}$ &             &             & 0.37         &              &   \\   
+                      & (0.13)       &             &             & (0.37)       &              &   \\   
+   Overconfidence     & 0.10         & 0.10        & 0.10        & 0.27         & 0.26         & 0.27\\   
+                      & (0.06)       & (0.06)      & (0.06)      & (0.17)       & (0.17)       & (0.17)\\   
+   Financial quiz     & 0.19$^{**}$  & 0.18$^{**}$ & 0.19$^{**}$ & 0.51$^{***}$ & 0.47$^{***}$ & 0.52$^{***}$\\   
+                      & (0.06)       & (0.06)      & (0.06)      & (0.19)       & (0.17)       & (0.19)\\   
+   College education  & -0.04        & -0.05       & -0.04       & -0.10        & -0.14        & -0.11\\   
+                      & (0.13)       & (0.10)      & (0.13)      & (0.34)       & (0.29)       & (0.36)\\   
+   Female             & 0.04         &             & 0.04        & 0.12         &              & 0.12\\   
+                      & (0.13)       &             & (0.13)      & (0.34)       &              & (0.35)\\   
+   Age                & -0.03        &             & -0.03       & -0.08        &              & -0.08\\   
+                      & (0.05)       &             & (0.05)      & (0.14)       &              & (0.14)\\   
+   Trading experience & -0.07        &             & -0.07       & -0.19        &              & -0.19\\   
+                      & (0.12)       &             & (0.12)      & (0.32)       &              & (0.33)\\   
+   Risk aversion      & -0.02        &             & -0.02       & -0.04        &              & -0.04\\   
+                      & (0.05)       &             & (0.05)      & (0.14)       &              & (0.14)\\   
+   \midrule
+   \emph{Fixed-effects}\\
+   Round number       &              & Yes         & Yes         &              & Yes          & Yes\\  
+   \midrule
+   \emph{Fit statistics}\\
+   Observations       & 528          & 528         & 528         & 528          & 528          & 528\\  
+   Pseudo R$^2$       & 0.06         & 0.08        & 0.08        & 0.06         & 0.08         & 0.09\\  
+   \midrule \midrule
+   \multicolumn{7}{l}{\emph{Clustered (Participant \& Round number) standard-errors in parentheses}}\\
+   \multicolumn{7}{l}{\emph{Signif. Codes: ***: 0.01, **: 0.05, *: 0.1}}\\
+\end{tabular}
+\par\endgroup
