@@ -1,7 +1,11 @@
 """
-Read one registered lab session from data/raw/ and write a payment workbook.
+Read one registered session from data/raw/ and write a payment workbook.
 
-Output: data/payments/payments_{session_id}.xlsx (lab folder date).
+Output: data/payments/payments_{session_id}.xlsx and session_log_{session_id}.yaml.
+
+The amount is the one shown on the SessionPayoff page: the wealth of the
+randomly selected main round plus that round's forecast bonus, in E$, times
+the session's exchange rate. The Prolific ID is participant.label.
 """
 
 from __future__ import annotations
@@ -12,6 +16,7 @@ from pathlib import Path
 
 import pandas as pd
 
+from exports import load_people, session_exchange_rate
 from paths import (
     get_session,
     load_parameters,
@@ -20,18 +25,18 @@ from paths import (
     session_log_path,
 )
 from session_log import (
-    CSV_READ_KW,
     build_session_record,
     classify_participants,
     collect_quality_flags,
     format_stdout,
+    nonempty,
     write_session_log,
 )
 
-LAB_COLUMNS = [
+PAYMENT_COLUMNS = [
     "participant_code",
-    "email",
-    "student_id",
+    "prolific_id",
+    "payoff_points",
     "participation_fee",
     "experimental_payoff",
     "total_payment",
@@ -44,14 +49,6 @@ def money(value) -> float:
     )
 
 
-_EMPTY = {"", "nan", "<na>", "none", "nat"}
-
-
-def _has_value(series: pd.Series) -> pd.Series:
-    text = series.astype("string").str.strip().str.lower()
-    return text.notna() & ~text.isin(_EMPTY)
-
-
 def build_payments(
     completed: pd.DataFrame,
     *,
@@ -59,26 +56,17 @@ def build_payments(
     participation_fee: float,
 ) -> pd.DataFrame:
     if completed.empty:
-        return pd.DataFrame(columns=LAB_COLUMNS)
+        return pd.DataFrame(columns=PAYMENT_COLUMNS)
 
-    # Contact details are optional (collect_contact_info can be off), so a
-    # completer with no email still gets a payment row.
     out = pd.DataFrame(
         {
             "participant_code": completed["participant.code"].astype(str).str.strip(),
-            "email": completed["player.email"].astype(str).str.strip(),
-            "student_id": completed["player.student_id"]
-            .astype(str)
-            .str.strip()
-            .str.replace(r"\.0$", "", regex=True),
-            "experimental_payoff_points": pd.to_numeric(
-                completed["participant.payoff"], errors="coerce"
-            ),
+            "prolific_id": completed["participant.label"].astype("string").str.strip(),
+            "payoff_points": pd.to_numeric(completed["payoff_points"], errors="coerce"),
         }
     )
-    for column in ("email", "student_id"):
-        out.loc[~_has_value(out[column]), column] = ""
-    out["experimental_payoff"] = out["experimental_payoff_points"].map(
+    out.loc[~nonempty(out["prolific_id"]), "prolific_id"] = ""
+    out["experimental_payoff"] = out["payoff_points"].map(
         lambda pts: money(float(pts) * exchange_rate) if pd.notna(pts) else None
     )
     out["participation_fee"] = money(participation_fee)
@@ -89,7 +77,7 @@ def build_payments(
         axis=1,
     )
     return (
-        out[LAB_COLUMNS]
+        out[PAYMENT_COLUMNS]
         .sort_values(["participant_code"], kind="mergesort")
         .reset_index(drop=True)
     )
@@ -101,23 +89,12 @@ def write_payments_xlsx(payments: pd.DataFrame, dest: Path) -> Path:
         payments.to_excel(writer, sheet_name="payments", index=False)
         ws = writer.sheets["payments"]
         for row in range(2, len(payments) + 2):
-            ws[f"C{row}"].number_format = "@"
-            if ws[f"C{row}"].value is not None:
-                ws[f"C{row}"].value = str(ws[f"C{row}"].value)
+            ws[f"B{row}"].number_format = "@"
             for col in ("D", "E", "F"):
                 ws[f"{col}{row}"].number_format = '"$"#,##0.00'
         ws.auto_filter.ref = ws.dimensions
         ws.freeze_panes = "A2"
     return dest
-
-
-def load_post_exp(raw_path, export_date: str, oTree_codes: list[str]) -> pd.DataFrame:
-    post_exp = pd.read_csv(
-        raw_path / f"post_exp_{export_date}.csv",
-        **CSV_READ_KW,
-        dtype={"player.email": "string", "player.student_id": "string"},
-    )
-    return post_exp[post_exp["session.code"].isin(list(oTree_codes))].copy()
 
 
 def process_payments(session_id: str) -> dict:
@@ -130,13 +107,14 @@ def process_payments(session_id: str) -> dict:
             "Drop the oTree CSVs under data/raw/{session_id}/ and register the session."
         )
 
-    post_exp = load_post_exp(raw_path, session["export_date"], session["oTree_codes"])
+    people = load_people(session)
+    exchange_rate = session_exchange_rate(people)
     groups = classify_participants(
-        post_exp, completed_pages=list(params["completed_pages"])
+        people, completed_pages=list(params["completed_pages"])
     )
     payments = build_payments(
         groups["completed"],
-        exchange_rate=params["exchange_rate"],
+        exchange_rate=exchange_rate,
         participation_fee=params["participation_fee"],
     )
     flags = collect_quality_flags(groups=groups, payments=payments)
@@ -145,6 +123,7 @@ def process_payments(session_id: str) -> dict:
         groups=groups,
         payments=payments,
         params=params,
+        exchange_rate=exchange_rate,
         flags=flags,
     )
 
@@ -158,7 +137,7 @@ def process_payments(session_id: str) -> dict:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Build the payment workbook for one registered lab session."
+        description="Build the payment workbook for one registered session."
     )
     parser.add_argument(
         "--session",

@@ -1,9 +1,10 @@
-# Payment and design parameters. Keep these aligned with the oTree session
-# config used for the registered sessions.
+# Payment and design parameters.
+#
+# The exchange rate is not set here. It is read from each session's own oTree
+# config in the export (session.config.real_world_currency_per_point), so the
+# payment file always uses the rate participants were shown.
 
-exchange_rate: 0.20 # E$ to CAD
-participation_fee: 0.00 # CAD show-up fee; set this before building a payment file
+participation_fee: 0.00 # CAD added to every payment row. Prolific base pay is set on Prolific, so this stays 0.
 endowment: 100 # E$ per round, before the data fee
 completed_pages: # oTree pages that count as finished
-  - FinalForProlific
-  - Payoff
+  - SessionPayoff

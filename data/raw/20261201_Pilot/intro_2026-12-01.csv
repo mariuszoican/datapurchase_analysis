@@ -1,0 +1,207 @@
+﻿participant.id_in_session,participant.code,participant.label,participant._is_bot,participant._index_in_pages,participant._max_page_index,participant._current_app_name,participant._current_page_name,participant.time_started_utc,participant.visited,participant.mturk_worker_id,participant.mturk_assignment_id,participant.payoff,player.id_in_group,player.role,player.payoff,player.consent,player.treatment,player.user_agent_browser,player.user_agent_browser_version,player.user_agent_os,player.user_agent_os_version,player.user_agent_device,player.user_agent_is_bot,player.user_agent_is_mobile,player.user_agent_is_tablet,player.user_agent_is_pc,player.attention_check,player.attention_check_passed,player.q1,player.q2,player.q3,player.q4,player.q5,player.q6,group.id_in_subsession,subsession.round_number,session.code,session.label,session.mturk_HITId,session.mturk_HITGroupId,session.comment,session.is_demo
+1,jgr459yl,,0,0,107,,,,0,,,0.0,1,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,92a8wgm2,,,,,1
+2,bwkfzc2e,,0,37,107,main,Trade,2026-12-01 16:52:43.940340,1,,,0.0,2,,0.0,1,mandatory,Edge,158.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,92a8wgm2,,,,,1
+3,zaf5end2,,0,0,107,,,,0,,,0.0,3,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,92a8wgm2,,,,,1
+4,vdh14t06,,0,0,107,,,,0,,,0.0,4,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,92a8wgm2,,,,,1
+5,3y4z5stg,,0,0,107,,,,0,,,0.0,5,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,92a8wgm2,,,,,1
+6,3hn53cmn,,0,0,107,,,,0,,,0.0,6,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,92a8wgm2,,,,,1
+1,7gwspz50,6a08c54900faffdc114eb097,0,108,107,main,SessionPayoff,2026-12-01 17:22:42.332959,1,,,0.0,1,,0.0,1,free,Chrome,157.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+2,7qv0hriz,6ad0014c78d5273149a1689e,0,108,107,main,SessionPayoff,2026-12-01 17:22:46.079175,1,,,0.0,2,,0.0,1,mandatory,Edge,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+3,vs070xoi,6a0e20ce757b0e8ca13fbf2b,0,2,107,intro,Instructions,2026-12-01 17:23:11.745508,1,,,0.0,3,,0.0,1,optional,Chrome,158.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+4,ne82sjmk,65e5ec750fc9bb0e45707530,0,108,107,main,SessionPayoff,2026-12-01 17:23:45.952893,1,,,0.0,4,,0.0,1,free,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+5,807j660o,6a0da93c7800f8ed95424872,0,108,107,main,SessionPayoff,2026-12-01 17:23:46.371103,1,,,0.0,5,,0.0,1,mandatory,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+6,myeo5one,69023feeb394ce78b108d766,0,108,107,main,SessionPayoff,2026-12-01 17:25:10.808159,1,,,0.0,6,,0.0,1,optional,Chrome,157.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+7,bzo9j0vb,6b09ead510ab22a0b7e1e945,0,108,107,main,SessionPayoff,2026-12-01 17:25:46.311742,1,,,0.0,7,,0.0,1,free,Chrome,158.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+8,52tun4cx,69b04f7df5ccc90335fec74e,0,108,107,main,SessionPayoff,2026-12-01 17:26:28.329434,1,,,0.0,8,,0.0,1,mandatory,Chrome,158.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+9,lzimq4g1,6ae51bb24011c2538d488ed0,0,108,107,main,SessionPayoff,2026-12-01 17:27:13.689632,1,,,0.0,9,,0.0,1,optional,Edge,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+10,k9lhqrpd,69b21c3842b87b709f771909,0,108,107,main,SessionPayoff,2026-12-01 17:27:48.686083,1,,,0.0,10,,0.0,1,free,Firefox,161.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+11,muidydkj,6a74cbaa67f22fab4c1b8a2e,0,108,107,main,SessionPayoff,2026-12-01 17:28:25.193982,1,,,0.0,11,,0.0,1,mandatory,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+12,iyqdz3bj,1J80OTjZ12y09ZzL5L6n5O6Z,0,1,107,intro,Consent,2026-12-01 17:28:28.976931,1,,,0.0,12,,0.0,,optional,Chrome,157.0.0,Windows,10,Other,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+13,1e7lowjq,69d795ade8fbc96c42ae1345,0,108,107,main,SessionPayoff,2026-12-01 17:28:36.258876,1,,,0.0,13,,0.0,1,free,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+14,e3f82qk8,6b0b174ad55c639f0251556f,0,108,107,main,SessionPayoff,2026-12-01 17:28:41.874454,1,,,0.0,14,,0.0,1,mandatory,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+15,8q8i1eq3,6997657c634ff1298999e05a,0,108,107,main,SessionPayoff,2026-12-01 17:29:06.799051,1,,,0.0,15,,0.0,1,optional,Chrome,157.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+16,2gdyfsrs,6a984e8cad48d0ea0e35f858,0,108,107,main,SessionPayoff,2026-12-01 17:29:22.676386,1,,,0.0,16,,0.0,1,free,Chrome,137.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+17,ua5vbpqk,69295fa08b858d074685e348,0,108,107,main,SessionPayoff,2026-12-01 17:29:26.769817,1,,,0.0,17,,0.0,1,mandatory,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+18,668ss220,670fb0ee4cfe3a277af93751,0,108,107,main,SessionPayoff,2026-12-01 17:29:33.380025,1,,,0.0,18,,0.0,1,optional,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+19,qzdc7zju,6777b316903f1b12e902e041,0,108,107,main,SessionPayoff,2026-12-01 17:29:46.626908,1,,,0.0,19,,0.0,1,free,Edge,157.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+20,eu54ag16,5d8e154af2858200171fdb95,0,3,107,intro,comprehensionQuestions,2026-12-01 17:30:06.443050,1,,,0.0,20,,0.0,1,mandatory,Chrome,158.0.0,Windows,10,Other,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+21,i8qa0r5e,6af349e7fdc77ce969d8cb8f,0,108,107,main,SessionPayoff,2026-12-01 17:30:32.997471,1,,,0.0,21,,0.0,1,optional,Chrome,147.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+22,iuvm9f5f,6af1a7a0e458c453eb05d9fa,0,108,107,main,SessionPayoff,2026-12-01 17:31:08.718890,1,,,0.0,22,,0.0,1,free,Edge,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+23,tq1k85zt,6b055376f1d4380ef4d97c1b,0,108,107,main,SessionPayoff,2026-12-01 17:31:19.345583,1,,,0.0,23,,0.0,1,mandatory,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+24,v7obbxl2,676add84a7c12204af3e4c90,0,3,107,intro,comprehensionQuestions,2026-12-01 17:31:23.973006,1,,,0.0,24,,0.0,1,optional,Chrome,158.0.0,Windows,10,Other,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+25,v5ldqrpo,6a046a67dc2fab30c54305fb,0,108,107,main,SessionPayoff,2026-12-01 17:31:34.802052,1,,,0.0,25,,0.0,1,free,Chrome,159.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+26,3ic9hahf,6ab99945f1d57e9e0a4c3a3d,0,108,107,main,SessionPayoff,2026-12-01 17:31:40.521348,1,,,0.0,26,,0.0,1,mandatory,Chrome,150.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+27,rkjn4321,6af33fce98209eeb99acb525,0,108,107,main,SessionPayoff,2026-12-01 17:31:41.884518,1,,,0.0,27,,0.0,1,optional,FacebookBot,1.1,Mac OS X,10.11.1,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+28,ldnslysl,6aed9d3910713af7819f5d80,0,108,107,main,SessionPayoff,2026-12-01 17:31:43.009560,1,,,0.0,28,,0.0,1,free,Chrome,158.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+29,qxre3ifj,6aec6de6f96509f5e1cb9cfd,0,108,107,main,SessionPayoff,2026-12-01 17:32:16.208806,1,,,0.0,29,,0.0,1,mandatory,Edge,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+30,8n5ui6zd,6b072482c7b3d628da359359,0,108,107,main,SessionPayoff,2026-12-01 17:32:20.620094,1,,,0.0,30,,0.0,1,optional,Chrome,150.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+31,4cpw1mm3,6b0d38f25171450a21c2a88e,0,3,107,intro,comprehensionQuestions,2026-12-01 17:32:42.772077,1,,,0.0,31,,0.0,1,free,Chrome,154.0.0,Windows,10,Other,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+32,ow7jqohz,6af9762c93d1e1416e8f546e,0,108,107,main,SessionPayoff,2026-12-01 17:32:43.175129,1,,,0.0,32,,0.0,1,mandatory,Chrome,157.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+33,00txsl9s,6afe4fd70ee7f567d4c4feab,0,1,107,intro,Consent,2026-12-01 17:32:50.899140,1,,,0.0,33,,0.0,,optional,Firefox,161.0,Mac OS X,10.15,Mac,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+34,qndejq0w,65c67f6c48aaedddc1b5d668,0,108,107,main,SessionPayoff,2026-12-01 17:33:22.590465,1,,,0.0,34,,0.0,1,free,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+35,8t1yopwt,6b06a92a93ddac7ae5243356,0,108,107,main,SessionPayoff,2026-12-01 17:33:43.662076,1,,,0.0,35,,0.0,1,mandatory,Chrome,158.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+36,pfx0lxpy,6ad3ee3af5f7f36c33068351,0,108,107,main,SessionPayoff,2026-12-01 17:33:48.823231,1,,,0.0,36,,0.0,1,optional,Chrome,152.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+37,u9z9arl4,6a3090ec1a7afbd7da1b4dc6,0,108,107,main,SessionPayoff,2026-12-01 17:33:57.639979,1,,,0.0,37,,0.0,1,free,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+38,32ikgjfz,69bb774707224f55d8069f8b,0,108,107,main,SessionPayoff,2026-12-01 17:34:06.663238,1,,,0.0,38,,0.0,1,mandatory,Chrome,154.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+39,wfz1p2cw,6af1f3ff8f8564a8a1db3c34,0,3,107,intro,comprehensionQuestions,2026-12-01 17:34:19.712565,1,,,0.0,39,,0.0,1,optional,Edge,158.0.0,Windows,10,Other,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+40,74ikw3p3,659c0682d109f8537a89fdd3,0,108,107,main,SessionPayoff,2026-12-01 17:34:22.772047,1,,,0.0,40,,0.0,1,free,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+41,06ed1aql,6acd4ea1de36bbb30555a504,0,2,107,intro,Instructions,2026-12-01 17:34:41.893661,1,,,0.0,41,,0.0,1,mandatory,Chrome,158.0.0,Windows,10,Other,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+42,oyu3gv0s,6aeb172ba0b39c3f215b034c,0,108,107,main,SessionPayoff,2026-12-01 17:34:46.164847,1,,,0.0,42,,0.0,1,optional,Chrome,157.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+43,z3cdg7fy,6b089e1d464a91ff07a2e2fd,0,108,107,main,SessionPayoff,2026-12-01 17:34:52.941536,1,,,0.0,43,,0.0,1,free,Chrome,148.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+44,cjx2sibp,69f0103fb483f6ee6a947eb3,0,3,107,intro,comprehensionQuestions,2026-12-01 17:34:55.303163,1,,,0.0,44,,0.0,1,mandatory,Chrome,150.0.0,Chrome OS,14541.0.0,Other,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+45,84u0sb1s,6ae32d12c72a1aa6ce79ddc7,0,108,107,main,SessionPayoff,2026-12-01 17:35:37.371200,1,,,0.0,45,,0.0,1,optional,Chrome,151.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+46,rkz4onnl,6acdd214a75445b88c867370,0,108,107,main,SessionPayoff,2026-12-01 17:35:50.724407,1,,,0.0,46,,0.0,1,free,Chrome,152.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+47,ei1truii,5c5346b553fba80001bc9662,0,3,107,intro,comprehensionQuestions,2026-12-01 17:36:09.397651,1,,,0.0,47,,0.0,1,mandatory,Firefox,159.0,Mac OS X,10.15,Mac,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+48,gb286z3r,6af384feb32b1413a9c28380,0,108,107,main,SessionPayoff,2026-12-01 17:36:58.603903,1,,,0.0,48,,0.0,1,optional,Firefox,159.0,Mac OS X,10.15,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+49,atih0h6k,67ca1243e7c4d398474fc95d,0,108,107,main,SessionPayoff,2026-12-01 17:37:07.769950,1,,,0.0,49,,0.0,1,free,Chrome,146.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+50,kznmht2a,5fbf90f025a567296d943c7e,0,108,107,main,SessionPayoff,2026-12-01 17:37:16.387163,1,,,0.0,50,,0.0,1,mandatory,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+51,0xfup38o,58b20a24c352cc0001ed554b,0,108,107,main,SessionPayoff,2026-12-01 17:37:45.036630,1,,,0.0,51,,0.0,1,optional,Chrome,132.0.0,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+52,ixjexsjd,6a1e93a3a409de92d38f9059,0,108,107,main,SessionPayoff,2026-12-01 17:38:16.741798,1,,,0.0,52,,0.0,1,free,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+53,ayfuusgs,5a2175a6c3e60a0001780c63,0,108,107,main,SessionPayoff,2026-12-01 17:38:28.234814,1,,,0.0,53,,0.0,1,mandatory,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+54,y6t8wdf9,6afcf17a248394b02285570f,0,108,107,main,SessionPayoff,2026-12-01 17:39:13.120904,1,,,0.0,54,,0.0,1,optional,Chrome,152.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+55,l4d4k2go,6af3481b8922445a1dd4f45b,0,108,107,main,SessionPayoff,2026-12-01 17:39:15.311212,1,,,0.0,55,,0.0,1,free,Chrome,154.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+56,ityoj0an,6ade7f4c483e80bb57ee734d,0,108,107,main,SessionPayoff,2026-12-01 17:39:42.385764,1,,,0.0,56,,0.0,1,mandatory,Chrome,151.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+57,bhslxr0m,66ccdd9f6b12c6ea6fa01f42,0,108,107,main,SessionPayoff,2026-12-01 17:39:54.481364,1,,,0.0,57,,0.0,1,optional,Chrome,158.0.0,Android,10,K,0,0,1,0,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+58,ucwjeu46,6ace3afc3fd5de47a1648d0f,0,108,107,main,SessionPayoff,2026-12-01 17:40:10.985895,1,,,0.0,58,,0.0,1,free,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+59,heebb6h8,6ad7e26d609b51d5dec33666,0,108,107,main,SessionPayoff,2026-12-01 17:40:51.746814,1,,,0.0,59,,0.0,1,mandatory,Chrome,148.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+60,dh5nieqo,69fcbcd4460fdf1315cbf720,0,108,107,main,SessionPayoff,2026-12-01 17:41:40.452023,1,,,0.0,60,,0.0,1,optional,Chrome,150.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+61,i1kc1d1s,6aef8da45b006e2c888f7223,0,108,107,main,SessionPayoff,2026-12-01 17:41:46.417291,1,,,0.0,61,,0.0,1,free,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+62,ra2o7k7i,6aeed7063b7c5f8975f480fd,0,108,107,main,SessionPayoff,2026-12-01 17:42:14.241765,1,,,0.0,62,,0.0,1,mandatory,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+63,7xtp9ja1,6a07ccf74644eb8c454b9bf7,0,3,107,intro,comprehensionQuestions,2026-12-01 17:42:18.018859,1,,,0.0,63,,0.0,1,optional,Mobile Safari,27.2,iOS,18.7,iPhone,0,1,0,0,,,,,,,,,1,1,vf5js5pf,,,,,0
+64,ehpao3d4,6afb04bbed98b3e677287aed,0,108,107,main,SessionPayoff,2026-12-01 17:42:42.304945,1,,,0.0,64,,0.0,1,free,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+65,wqvbz0lc,6a03cf51ab01447d076f3839,0,108,107,main,SessionPayoff,2026-12-01 17:43:03.995689,1,,,0.0,65,,0.0,1,mandatory,Chrome,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+66,fgnfma7h,6ae3aba285ea13a21c0dbfa0,0,108,107,main,SessionPayoff,2026-12-01 17:46:58.100757,1,,,0.0,66,,0.0,1,optional,Chrome,148.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+67,1h4szn4g,5b35824a975e260001e9b7a6,0,108,107,main,SessionPayoff,2026-12-01 17:50:08.556486,1,,,0.0,67,,0.0,1,free,Chrome,157.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+68,kvwntnok,6af3abfd10348650d0394c8a,0,108,107,main,SessionPayoff,2026-12-01 17:51:17.247315,1,,,0.0,68,,0.0,1,mandatory,Safari,26.4,Mac OS X,10.15.7,Mac,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+69,p0wcrkfl,6658e3a17e6bf9bb061671db,0,108,107,main,SessionPayoff,2026-12-01 17:53:39.991697,1,,,0.0,69,,0.0,1,optional,Chrome,148.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+70,nu2m4xtv,63690a2fac1145493528cb9f,0,3,107,intro,comprehensionQuestions,2026-12-01 17:53:42.912090,1,,,0.0,70,,0.0,1,free,Firefox,160.0,Windows,10,Other,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+71,8g8wrvdi,69136c5a84e5ab1278a198e1,0,108,107,main,SessionPayoff,2026-12-01 17:55:48.907501,1,,,0.0,71,,0.0,1,mandatory,Edge,158.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+72,2do958as,6b09e6a15ad935e8a24b3937,0,3,107,intro,comprehensionQuestions,2026-12-01 18:00:42.226097,1,,,0.0,72,,0.0,1,optional,Firefox,161.0,Mac OS X,10.15,Mac,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+73,tiu9mfec,6b06253d63a9a714f2d0da6c,0,9,107,main,Trade,2026-12-01 18:10:13.574978,1,,,0.0,73,,0.0,1,free,Chrome,154.0.0,Windows,10,Other,0,0,0,1,third_option,1,,,,,,,1,1,vf5js5pf,,,,,0
+74,2elfp5v2,6ad64d01b258f778989c02ff,0,1,107,intro,Consent,2026-12-01 18:35:29.504546,1,,,0.0,74,,0.0,,mandatory,Chrome,157.0.0,Windows,10,Other,0,0,0,1,,,,,,,,,1,1,vf5js5pf,,,,,0
+75,sqpjocwi,,0,0,107,,,,0,,,0.0,75,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+76,soy4zzpe,,0,0,107,,,,0,,,0.0,76,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+77,yl6160wu,,0,0,107,,,,0,,,0.0,77,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+78,bzg84u1l,,0,0,107,,,,0,,,0.0,78,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+79,71r4tpub,,0,0,107,,,,0,,,0.0,79,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+80,asukz4y5,,0,0,107,,,,0,,,0.0,80,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+81,0oj4zamb,,0,0,107,,,,0,,,0.0,81,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+82,5cd5f5ss,,0,0,107,,,,0,,,0.0,82,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+83,kzeukmpr,,0,0,107,,,,0,,,0.0,83,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+84,m7gygcqt,,0,0,107,,,,0,,,0.0,84,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+85,y27ifusf,,0,0,107,,,,0,,,0.0,85,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+86,hlepixdt,,0,0,107,,,,0,,,0.0,86,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+87,2jghjn2f,,0,0,107,,,,0,,,0.0,87,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+88,xxn8j0nc,,0,0,107,,,,0,,,0.0,88,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+89,s2hs2ivu,,0,0,107,,,,0,,,0.0,89,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+90,rkyfiyli,,0,0,107,,,,0,,,0.0,90,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+91,l465dd07,,0,0,107,,,,0,,,0.0,91,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+92,97kj46hk,,0,0,107,,,,0,,,0.0,92,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+93,j24ut1nc,,0,0,107,,,,0,,,0.0,93,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+94,lpkg3m94,,0,0,107,,,,0,,,0.0,94,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+95,n4la82si,,0,0,107,,,,0,,,0.0,95,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+96,6fr7kpiz,,0,0,107,,,,0,,,0.0,96,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+97,82xmx7x6,,0,0,107,,,,0,,,0.0,97,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+98,cct2p7ym,,0,0,107,,,,0,,,0.0,98,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+99,ufyuz1zj,,0,0,107,,,,0,,,0.0,99,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+100,3jex2ux1,,0,0,107,,,,0,,,0.0,100,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+101,afzklixk,,0,0,107,,,,0,,,0.0,101,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+102,x2q3c8ws,,0,0,107,,,,0,,,0.0,102,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+103,1k0pb9m0,,0,0,107,,,,0,,,0.0,103,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+104,m1qx1dzr,,0,0,107,,,,0,,,0.0,104,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+105,n7je6zgq,,0,0,107,,,,0,,,0.0,105,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+106,wvge7is7,,0,0,107,,,,0,,,0.0,106,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+107,02sr7qcz,,0,0,107,,,,0,,,0.0,107,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+108,szu3ymxl,,0,0,107,,,,0,,,0.0,108,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+109,wb9jqu8b,,0,0,107,,,,0,,,0.0,109,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+110,0vuuncjq,,0,0,107,,,,0,,,0.0,110,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+111,1yv16tpn,,0,0,107,,,,0,,,0.0,111,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+112,v0yz7odk,,0,0,107,,,,0,,,0.0,112,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+113,yarxxifw,,0,0,107,,,,0,,,0.0,113,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+114,w63p1r4k,,0,0,107,,,,0,,,0.0,114,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+115,gsgojo9l,,0,0,107,,,,0,,,0.0,115,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+116,tron0ji7,,0,0,107,,,,0,,,0.0,116,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+117,vs9mqe7a,,0,0,107,,,,0,,,0.0,117,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+118,das5hdqg,,0,0,107,,,,0,,,0.0,118,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+119,mz9s3phn,,0,0,107,,,,0,,,0.0,119,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+120,9hx5hhgf,,0,0,107,,,,0,,,0.0,120,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+121,cl4c0ue7,,0,0,107,,,,0,,,0.0,121,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+122,3l3jfo3n,,0,0,107,,,,0,,,0.0,122,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+123,njg0f8mi,,0,0,107,,,,0,,,0.0,123,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+124,f92if477,,0,0,107,,,,0,,,0.0,124,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+125,kce22ecc,,0,0,107,,,,0,,,0.0,125,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+126,5t3edob0,,0,0,107,,,,0,,,0.0,126,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+127,oszfpcay,,0,0,107,,,,0,,,0.0,127,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+128,q0hwwgk9,,0,0,107,,,,0,,,0.0,128,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+129,2bhgosum,,0,0,107,,,,0,,,0.0,129,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+130,kfhgjhno,,0,0,107,,,,0,,,0.0,130,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+131,elbykpwb,,0,0,107,,,,0,,,0.0,131,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+132,kym5lh1b,,0,0,107,,,,0,,,0.0,132,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+133,rs0poxd4,,0,0,107,,,,0,,,0.0,133,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+134,l3gjif3x,,0,0,107,,,,0,,,0.0,134,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+135,cbldsew7,,0,0,107,,,,0,,,0.0,135,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+136,ofcrsu99,,0,0,107,,,,0,,,0.0,136,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+137,26dja71v,,0,0,107,,,,0,,,0.0,137,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+138,3lczvegp,,0,0,107,,,,0,,,0.0,138,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+139,l344jy84,,0,0,107,,,,0,,,0.0,139,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+140,of9u36ur,,0,0,107,,,,0,,,0.0,140,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+141,zy13jsrb,,0,0,107,,,,0,,,0.0,141,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+142,0evwiwic,,0,0,107,,,,0,,,0.0,142,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+143,zg0sm4sy,,0,0,107,,,,0,,,0.0,143,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+144,wpwf7q7x,,0,0,107,,,,0,,,0.0,144,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+145,s4vvcwel,,0,0,107,,,,0,,,0.0,145,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+146,1gv16mxe,,0,0,107,,,,0,,,0.0,146,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+147,2rp3blk5,,0,0,107,,,,0,,,0.0,147,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+148,nb7s7bo7,,0,0,107,,,,0,,,0.0,148,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+149,75xxbuop,,0,0,107,,,,0,,,0.0,149,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+150,ip2zfdf0,,0,0,107,,,,0,,,0.0,150,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+151,qtj7v3lo,,0,0,107,,,,0,,,0.0,151,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+152,vxspdag8,,0,0,107,,,,0,,,0.0,152,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+153,1zq53qy5,,0,0,107,,,,0,,,0.0,153,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+154,h8vtacf2,,0,0,107,,,,0,,,0.0,154,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+155,wu5e8u0y,,0,0,107,,,,0,,,0.0,155,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+156,vqkwx7jc,,0,0,107,,,,0,,,0.0,156,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+157,m054tdp3,,0,0,107,,,,0,,,0.0,157,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+158,swysj547,,0,0,107,,,,0,,,0.0,158,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+159,0g6d8eb1,,0,0,107,,,,0,,,0.0,159,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+160,gy7gvhls,,0,0,107,,,,0,,,0.0,160,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+161,8je9kwzc,,0,0,107,,,,0,,,0.0,161,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+162,3zp7jmnl,,0,0,107,,,,0,,,0.0,162,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+163,95ypg85y,,0,0,107,,,,0,,,0.0,163,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+164,7vtr72r1,,0,0,107,,,,0,,,0.0,164,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+165,dhm33m5b,,0,0,107,,,,0,,,0.0,165,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+166,3ny973vw,,0,0,107,,,,0,,,0.0,166,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+167,4xwcjcap,,0,0,107,,,,0,,,0.0,167,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+168,yes4n57i,,0,0,107,,,,0,,,0.0,168,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+169,9qn46z8d,,0,0,107,,,,0,,,0.0,169,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+170,0eq8uzs2,,0,0,107,,,,0,,,0.0,170,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+171,ojt7hkv3,,0,0,107,,,,0,,,0.0,171,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+172,nnz8s4nu,,0,0,107,,,,0,,,0.0,172,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+173,dzetzhgk,,0,0,107,,,,0,,,0.0,173,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+174,nekvb9xz,,0,0,107,,,,0,,,0.0,174,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+175,lftkl5ej,,0,0,107,,,,0,,,0.0,175,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+176,m7bbclpl,,0,0,107,,,,0,,,0.0,176,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+177,x8axzyi8,,0,0,107,,,,0,,,0.0,177,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+178,ppvot9jj,,0,0,107,,,,0,,,0.0,178,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+179,6l8rtmsb,,0,0,107,,,,0,,,0.0,179,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+180,z666gs7o,,0,0,107,,,,0,,,0.0,180,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+181,bgiidbjr,,0,0,107,,,,0,,,0.0,181,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+182,jne432x0,,0,0,107,,,,0,,,0.0,182,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+183,1qu71s0q,,0,0,107,,,,0,,,0.0,183,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+184,zjm7yz01,,0,0,107,,,,0,,,0.0,184,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+185,dqmtnne2,,0,0,107,,,,0,,,0.0,185,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+186,l6i3uiuw,,0,0,107,,,,0,,,0.0,186,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+187,a4bca6da,,0,0,107,,,,0,,,0.0,187,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+188,giwgpnb7,,0,0,107,,,,0,,,0.0,188,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+189,867bebrg,,0,0,107,,,,0,,,0.0,189,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+190,odbliwyg,,0,0,107,,,,0,,,0.0,190,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+191,9k0qfzww,,0,0,107,,,,0,,,0.0,191,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+192,ilb635un,,0,0,107,,,,0,,,0.0,192,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+193,meiiajbz,,0,0,107,,,,0,,,0.0,193,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+194,j1atnr8y,,0,0,107,,,,0,,,0.0,194,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+195,6o618288,,0,0,107,,,,0,,,0.0,195,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+196,3ejrevj8,,0,0,107,,,,0,,,0.0,196,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+197,h9i4584p,,0,0,107,,,,0,,,0.0,197,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+198,gukhmlml,,0,0,107,,,,0,,,0.0,198,,0.0,,optional,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+199,h4x3wt8j,,0,0,107,,,,0,,,0.0,199,,0.0,,free,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0
+200,ula02tox,,0,0,107,,,,0,,,0.0,200,,0.0,,mandatory,,,,,,,,,,,,,,,,,,1,1,vf5js5pf,,,,,0

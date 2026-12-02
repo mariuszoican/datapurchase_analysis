@@ -1,0 +1,148 @@
+session_id: 20261201_Pilot
+export_date: '2026-12-01'
+oTree_codes:
+- vf5js5pf
+session_config: pilot_play
+platform_commit: 31ee622
+notes: 'Single-tape pilot on Prolific. Session config pilot_play: instructions, quiz
+  and rounds, no post-experiment app. Demo sessions 92a8wgm2 and i59s6xp3 are in the
+  same export and are excluded.'
+processed_at: '2026-12-01T18:53:58.416156+00:00'
+first_start_utc: '2026-12-01 17:22:42.332959'
+last_start_utc: '2026-12-01 18:35:29.504546'
+counts:
+  slots_in_export: 200
+  started: 74
+  completed: 59
+  incomplete: 15
+  never_started: 126
+  paid: 59
+treatments:
+  started:
+    free: 25
+    mandatory: 25
+    optional: 24
+  completed:
+    free: 22
+    mandatory: 20
+    optional: 17
+stopped_at:
+  intro/Consent: 3
+  intro/Instructions: 2
+  intro/comprehensionQuestions: 9
+  main/Trade: 1
+stopped_at_by_treatment:
+  free:
+    intro/comprehensionQuestions: 2
+    main/Trade: 1
+  mandatory:
+    intro/Consent: 1
+    intro/Instructions: 1
+    intro/comprehensionQuestions: 3
+  optional:
+    intro/Consent: 2
+    intro/Instructions: 1
+    intro/comprehensionQuestions: 4
+payoffs_points:
+  n: 59
+  min: 0.0
+  max: 201.0
+  mean: 116.97
+payments:
+  participation_fee_cad: 0.0
+  exchange_rate: 0.05
+  experimental_payoff_cad_sum: 345.05
+  total_payment_cad_sum: 345.05
+incomplete:
+- participant_code: vs070xoi
+  treatment: optional
+  page: Instructions
+  app: intro
+  index_in_pages: 2
+  time_started_utc: '2026-12-01 17:23:11.745508'
+- participant_code: iyqdz3bj
+  treatment: optional
+  page: Consent
+  app: intro
+  index_in_pages: 1
+  time_started_utc: '2026-12-01 17:28:28.976931'
+- participant_code: eu54ag16
+  treatment: mandatory
+  page: comprehensionQuestions
+  app: intro
+  index_in_pages: 3
+  time_started_utc: '2026-12-01 17:30:06.443050'
+- participant_code: v7obbxl2
+  treatment: optional
+  page: comprehensionQuestions
+  app: intro
+  index_in_pages: 3
+  time_started_utc: '2026-12-01 17:31:23.973006'
+- participant_code: 4cpw1mm3
+  treatment: free
+  page: comprehensionQuestions
+  app: intro
+  index_in_pages: 3
+  time_started_utc: '2026-12-01 17:32:42.772077'
+- participant_code: 00txsl9s
+  treatment: optional
+  page: Consent
+  app: intro
+  index_in_pages: 1
+  time_started_utc: '2026-12-01 17:32:50.899140'
+- participant_code: wfz1p2cw
+  treatment: optional
+  page: comprehensionQuestions
+  app: intro
+  index_in_pages: 3
+  time_started_utc: '2026-12-01 17:34:19.712565'
+- participant_code: 06ed1aql
+  treatment: mandatory
+  page: Instructions
+  app: intro
+  index_in_pages: 2
+  time_started_utc: '2026-12-01 17:34:41.893661'
+- participant_code: cjx2sibp
+  treatment: mandatory
+  page: comprehensionQuestions
+  app: intro
+  index_in_pages: 3
+  time_started_utc: '2026-12-01 17:34:55.303163'
+- participant_code: ei1truii
+  treatment: mandatory
+  page: comprehensionQuestions
+  app: intro
+  index_in_pages: 3
+  time_started_utc: '2026-12-01 17:36:09.397651'
+- participant_code: 7xtp9ja1
+  treatment: optional
+  page: comprehensionQuestions
+  app: intro
+  index_in_pages: 3
+  time_started_utc: '2026-12-01 17:42:18.018859'
+- participant_code: nu2m4xtv
+  treatment: free
+  page: comprehensionQuestions
+  app: intro
+  index_in_pages: 3
+  time_started_utc: '2026-12-01 17:53:42.912090'
+- participant_code: 2do958as
+  treatment: optional
+  page: comprehensionQuestions
+  app: intro
+  index_in_pages: 3
+  time_started_utc: '2026-12-01 18:00:42.226097'
+- participant_code: tiu9mfec
+  treatment: free
+  page: Trade
+  app: main
+  index_in_pages: 9
+  time_started_utc: '2026-12-01 18:10:13.574978'
+- participant_code: 2elfp5v2
+  treatment: mandatory
+  page: Consent
+  app: intro
+  index_in_pages: 1
+  time_started_utc: '2026-12-01 18:35:29.504546'
+flags:
+- 1 completers were not on a desktop browser

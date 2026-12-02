@@ -1,4 +1,4 @@
-# Session registry for the binomial-asset experiment.
+# Session registry for the single-tape experiment.
 #
 # Each entry maps a folder under data/raw/{id}/ to the date stamped in the
 # oTree CSV filenames and the session.code values to keep. Demo sessions in
@@ -7,8 +7,9 @@
 # Quote id values so YAML does not parse bare YYYYMMDD as integers.
 
 sessions:
-  - id: "20261127_Pilot"
-    export_date: "2026-11-27"
-    oTree_codes: [2gcmttqp]
+  - id: "20261201_Pilot"
+    export_date: "2026-12-01"
+    oTree_codes: [vf5js5pf]
     include: true
-    notes: "Binomial-asset pilot. Demo sessions m1vezlti and on9ulrva are in the same export and are excluded."
+    platform_commit: "31ee622"
+    notes: "Single-tape pilot on Prolific. Session config pilot_play: instructions, quiz and rounds, no post-experiment app. Demo sessions 92a8wgm2 and i59s6xp3 are in the same export and are excluded."
